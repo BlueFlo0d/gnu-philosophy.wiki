@@ -1,0 +1,1 @@
+文本可能引用自[gnu.org](gnu.org)并经过修改。在[Creative Commons Attribution-NoDerivatives 4.0 International License](https://creativecommons.org/licenses/by-nd/4.0/)下发布。
